@@ -1,6 +1,6 @@
 ---
 title: "Professional Insurance Credentials"
-excerpt: "A few accomplishments rekated the insurance industry, including work completed while interning at Scott Insurance."
+excerpt: "A few accomplishments related the insurance industry, including work completed while interning at Scott Insurance."
 collection: portfolio
 course: "Internships"
 term: "Summer 2025 & 2026"
