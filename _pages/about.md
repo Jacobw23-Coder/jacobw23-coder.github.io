@@ -12,8 +12,6 @@ redirect_from:
 <!-- WITH YOUR OWN CONTENT. DO NOT SUBMIT ROBIN HOKIE'S WORDS.    -->
 <!-- ============================================================ -->
 
-# Who I Am: Communicator, Leader, and Lifelong Learner
-
 Hello, I am a senior at Virginia Tech graduating in May 2027 with a Bachelor of Arts in Communication and a minor in Professional Sales. During my time at VT, I have developed a deep appreciation for communication as not only an academic discipline, but also as a major guiding force in life.
 
 I have come to realize that the daily, sometimes involuntary act of communicating is a remarkable thing. It shapes my understanding of the world around me, how I build relationships, and ultimately, how I decide the direction of my life. When approached intentionally, effective communication has the power to change my circumstances, open channels of opportunity, and positively influence the people around me. What once seemed like an intimidating and almost commonplace skill has become something I genuinely enjoy studying, practicing, and pursuing mastery.
