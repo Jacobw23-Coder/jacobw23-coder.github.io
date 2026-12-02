@@ -1,10 +1,10 @@
 ---
-title: "AI Analysis Memo 1: What a Human Communicator Brings"
-excerpt: "A landscape analysis memo making the case for the human communicator in an AI-shaped hiring market."
+title: "Professional Insurance Credentials"
+excerpt: "A few accomplishments rekated the insurance industry, including work completed while interning at Scott Insurance."
 collection: portfolio
-course: "CMST 4714: The Human Communicator in an Era of AI"
-term: "Fall 2026"
-date: 2026-09-02
+course: "Internships"
+term: "Summer 2025 & 2026"
+date: 2025-06-01 & 2026-06-01
 ---
 
 <!-- ============================================================ -->
@@ -12,16 +12,9 @@ date: 2026-09-02
 <!-- WITH YOUR OWN PROJECT CONTENT.                               -->
 <!-- ============================================================ -->
 
-**Assignment:** AI Analysis Memo 1 — Landscape Analysis
-**Submitted:** September 2, 2026
-**Audience:** Hiring manager, mid-size communications agency
+**Assignment:** Virginia Life, Health & Annuities License & Virginia Property and Casualty License
 
 ---
-
-**TO:** Search Committee, Communications Associate Position
-**FROM:** Robin Hokie
-**DATE:** September 2, 2026
-**RE:** Why hire a human communicator in 2026
 
 The question is fair: your agency can generate a first draft in under thirty seconds.
 Why pay a communicator to do what a language model does faster and cheaper?
