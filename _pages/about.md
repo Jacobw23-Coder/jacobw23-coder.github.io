@@ -36,7 +36,7 @@ Supported by Scott Insurance, I was able to study for and attain two major insur
 
 **This Website**
 
-The aim of this portfolio is to showcase more than just four years of obsolete college projects. It reflects my progression from a lost high school graduate to a problem-solving adult in just four short years. Included throughout the website are my résumé, projects, and miscellaneous accomplishments, offering a closer look at my development as a communicator and my readiness to enter the professional world. I am very grateful for how far I have come, but I am even more excited for all that lies ahead.
+The aim of this portfolio is to showcase more than just four years of obsolete college projects. It reflects my progression from a lost high school graduate to a problem-solving adult in just four short years. Included throughout the website are my résumé, projects, and miscellaneous accomplishments, offering a closer look at my development as a communicator and readiness to enter the professional world. I am very grateful for how far I have come, but I am even more excited for all that lies ahead.
 
 <!-- ============================================================ -->
 <!-- END OF EXAMPLE. START YOUR OWN ABOUT PAGE ABOVE THIS LINE.  -->
