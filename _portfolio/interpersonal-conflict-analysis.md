@@ -1,10 +1,9 @@
 ---
-title: "Conflict Style Analysis: A Case Study from My First Campus Job"
-excerpt: "An applied paper analyzing a real workplace conflict through interpersonal communication theory."
+title: "Media Writing"
+excerpt: "A brief look into my work with public relations and story-writing."
 collection: portfolio
-course: "CMST 2074: Interpersonal Communication"
+course: "Media Writing"
 term: "Spring 2024"
-date: 2024-04-15
 ---
 
 <!-- ============================================================ -->
@@ -12,8 +11,7 @@ date: 2024-04-15
 <!-- WITH YOUR OWN PROJECT CONTENT.                               -->
 <!-- ============================================================ -->
 
-**Assignment:** Applied Conflict Style Analysis (1,500 words)
-**Submitted:** April 15, 2024
+**Assignment:** Expert Q&A Interview Story
 **Audience:** Course instructor and peer reviewers
 
 ---
@@ -56,6 +54,12 @@ first time I understood that communication theory isn't just descriptive — it 
 a vocabulary for your own patterns, which is the precondition for changing them. I use
 that same self-diagnostic habit now when I look at my own drafts in CMST 4714, asking
 what intention I actually had versus what a reader would reasonably decode.
+
+## Expert Q&A Interview Story
+
+<p>If the embedded viewer is unavailable, <a href="{{ '/files/Media%20Professional%20Expert%20Q%26A-%20Jacob%20White.pdf' | relative_url }}">open or download the PDF</a>.</p>
+
+<iframe src="{{ '/files/Media%20Professional%20Expert%20Q%26A-%20Jacob%20White.pdf' | relative_url }}" title="Media Professional Expert Q&A PDF" width="100%" height="800" loading="lazy"></iframe>
 
 <!-- ============================================================ -->
 <!-- END OF EXAMPLE.                                              -->

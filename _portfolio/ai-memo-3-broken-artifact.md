@@ -1,5 +1,5 @@
 ---
-title: "Visual Media Deliverables Portfolio"
+title: "Visual Media Deliverables"
 excerpt: "A collection of my various visual media deliverables showcasing photogaraphy, videogaraphy, content creation, audio composition and graphic design."
 collection: portfolio
 course: "Visual Media"
