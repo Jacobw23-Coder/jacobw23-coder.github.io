@@ -26,14 +26,9 @@ date: 2024-11-20
 
 ---
 
-**Reflection** *(added for portfolio)*
+**Reflection** 
 
-This was the first project where "know your audience" stopped being a slogan and
-became a set of decisions I had to defend to a real client who would use my work. The
-platform-selection reversal is the part I'm proudest of: my first draft optimized for
-what looked good in class, and the client's actual usage data made me redo it. That
-habit — check what you assume against what you can verify — is the same instinct I now
-apply to auditing AI-drafted content for algorithmic audience assumptions in CMST 4714.
+This project marked the culmination of a semester's worth of sales-industry knowledge and expertise presented by Professor of Practice Mark Michalisin. In preparation for this presentation, my team and I were tasked with researching The Home Depot Pro and its offerings, then delivering a sales pitch to a fictitious customer in an effort to land a "sale." We demonstrated strategies such as closing, probing, and effective listening, along with other cornerstone skills of the sales profession. My time spent pursuing a sales minor at Virginia Tech has given me lifelong, practical business skills that are highly valued at any level of a professional organization. Through this final sales pitch project, I also made strong professional connections with professionals at The Home Depot as well as with the talented group of peers on my team.
 
 <!-- ============================================================ -->
 <!-- END OF EXAMPLE.                                              -->
