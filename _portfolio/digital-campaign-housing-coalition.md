@@ -4,7 +4,7 @@ excerpt: "A presentation slide deck showcasing my ability to create and successf
 collection: portfolio
 course: "Priinciples of Professional Selling"
 term: 
-date: 
+date: 2024-11-20
 ---
 
 <!-- ============================================================ -->
