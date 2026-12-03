@@ -7,22 +7,6 @@ term: "Summer 2025 & 2026"
 date: 2025-06-01 & 2026-06-01
 ---
 
-<!-- ============================================================ -->
-<!-- THIS IS A WORKED EXAMPLE. DELETE ALL OF THIS AND REPLACE IT  -->
-<!-- WITH YOUR OWN PROJECT CONTENT.                               -->
-<!-- ============================================================ -->
+<p>If the embedded viewer is unavailable, <a href="{{ '/files/insurance-credentials.pdf' | relative_url }}">open or download the PDF</a>.</p>
 
-**Current Licenses:** Virginia Life, Health & Annuities License & Virginia Property and Casualty License
-
----
-
-
----
-
-**Reflection** 
-
-
-
-<!-- ============================================================ -->
-<!-- END OF EXAMPLE.                                              -->
-<!-- ============================================================ -->
+<iframe src="{{ '/files/insurance-credentials.pdf' | relative_url }}" title="Insurance Credentials PDF" width="100%" height="800" loading="lazy"></iframe>
