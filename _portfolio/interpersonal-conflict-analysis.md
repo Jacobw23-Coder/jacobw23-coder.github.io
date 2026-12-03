@@ -18,42 +18,22 @@ term: "Spring 2024"
 
 ## Summary
 
-For this assignment I analyzed a real conflict from my first campus job, in the
-dining hall, between myself and a shift lead over how closing-shift tasks were being
-divided. Using the dual-concerns model of conflict styles (competing, avoiding,
-accommodating, compromising, collaborating), I traced how my own default style
-—avoiding, because I was new and didn't want to seem difficult—actually prolonged the
-conflict rather than resolving it.
 
-The paper walks through three stages:
+The interview accomplishes these three objectives:
 
-1. **What happened.** A factual account of two closing shifts where task division felt
-   unequal, and how each of us communicated (or failed to communicate) about it.
-2. **Style diagnosis.** I identified my own avoiding style and my shift lead's
-   competing style, and explained — using course concepts on power and relational
-   history — why those two styles combined to escalate rather than resolve the issue.
-3. **What collaborating would have looked like.** A rewritten version of the
-   conversation I should have had in week one, applying active listening and
-   interest-based (not position-based) framing.
+1. **Who?** Professor Margaret Couvillon of Virginia Tech is a notable and renowned voice in the field of bee entomology. She leads a research lab at Virginia Tech that aims to diagnose and address problems facing the world's pollinator populations, which are declining.
+2. **What?** Couvillon and her team of researchers are eager to raise awareness about the world's pollinator populations. She also wanted to debunk some of the misconceptions surrounding bees, and this interview gave her the opportunity to do so.
+3. **Why?** The world's pollinator populations play an enormous role in agricultural production across the globe. Much of the produce we consume would not be available without the work of bees, birds, and other vital insects. These populations are threatened by environmental changes, human intervention, and legislative practices. Couvillon is on the front lines of the fight against the potentially species-ending crisis facing the world's bees today.
 
-## Key concept applied
+## Key Skills Gained
 
-The paper leans on the distinction between **content conflict** (the actual task
-division) and **relationship conflict** (what the disagreement implied about respect
-and standing on the team) — a distinction I had not had language for before this
-course, despite having lived through plenty of both kinds of conflict already.
+Through the experience of interviewing, I gained the skill of effective, active listening. While Couvillon was speaking, I stayed engaged and listened to the complex information that was being given to me. This allowed the interview to flow in a more natural way, with the conversation following the fascinating pollinator facts that Couvillon brought up throughout the interview. I also gained the skill of media writing. WHen the interview was complete, the real work began. I was tasked with turning a 30-minute audio recording of our conversation into a fully-fletched, APA Stylebook comliant, Q&A story that could be published at any time. Following the guidelines I was given, the final story is an impressive read for anyone interested in the pollinator crisis of our time. I am proud of this work and I had a great deal of fun Researching, formulating questions, conducting the interview, and writing the story. 
 
 ---
 
-**Reflection** *(added for portfolio)*
+**Reflection** 
 
-This is the first paper in my coursework where I analyzed my own communication
-behavior instead of someone else's. It felt uncomfortable to write "I avoided this
-conflict and made it worse" in an assignment I was being graded on. But it's also the
-first time I understood that communication theory isn't just descriptive — it gives you
-a vocabulary for your own patterns, which is the precondition for changing them. I use
-that same self-diagnostic habit now when I look at my own drafts in CMST 4714, asking
-what intention I actually had versus what a reader would reasonably decode.
+Media writing and public relations are important facets of communication, and gaining the skills necessary to do both effectively has allowed me to improve immensely as a communicator. As covered on the different pages of my portfolio, written, visual, and auditory forms of communication are just as vital as verbal communication.
 
 ## Expert Q&A Interview Story
 
