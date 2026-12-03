@@ -1,5 +1,5 @@
 ---
-title: "Professional Insurance Credentials"
+title: "Insurance Credentials"
 excerpt: "A few accomplishments related to the insurance industry, including work completed while interning at Scott Insurance."
 collection: portfolio
 course: "Internships"
