@@ -240,9 +240,7 @@ image. Open these files to see the code (each one has a comment explaining it):
 
 | File | Shows how to |
 |------|--------------|
-| `_portfolio/speech-attention-economy.md` | Add a basic image |
 | `_portfolio/pr-campaign-plan.md` | Add an image with a caption |
-| `_portfolio/organizational-comm-audit.md` | Add an image with a styled caption (HTML) |
 | `_portfolio/intentio-algorithmi-presentation.md` | Make an image smaller and centered |
 
 The basic format is:
