@@ -7,6 +7,6 @@ term: "Summer 2025 & 2026"
 date: 2025-06-01 & 2026-06-01
 ---
 
-<p>If the embedded viewer is unavailable, <a href="{{ '/files/insurance-credentials.pdf' | relative_url }}">open or download the PDF</a>.</p>
+<p>If the embedded viewer is unavailable, <a href="{{ '/Virginia%20Insurance%20License%20(1).pdf' | relative_url }}">open or download the PDF</a>.</p>
 
-<iframe src="{{ '/files/insurance-credentials.pdf' | relative_url }}" title="Insurance Credentials PDF" width="100%" height="800" loading="lazy"></iframe>
+<iframe src="{{ '/Virginia%20Insurance%20License%20(1).pdf' | relative_url }}" title="Virginia Insurance License PDF" width="100%" height="800" loading="lazy"></iframe>
