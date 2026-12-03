@@ -5,6 +5,7 @@ collection: portfolio
 course: "CMST 4714: The Human Communicator in an Era of AI"
 term: "Fall 2026"
 date: 2026-10-28
+portfolio_order: bottom
 ---
 
 <!-- ============================================================ -->

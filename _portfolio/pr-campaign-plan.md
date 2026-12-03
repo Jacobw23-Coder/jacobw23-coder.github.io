@@ -5,6 +5,7 @@ collection: portfolio
 course: "CMST 4544: Public Relations Campaigns"
 term: "Spring 2026"
 date: 2026-04-24
+portfolio_order: bottom
 ---
 
 <!-- ============================================================ -->

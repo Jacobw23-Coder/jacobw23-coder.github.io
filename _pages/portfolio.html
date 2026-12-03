@@ -12,6 +12,11 @@ from my first public speaking course through CMST 4714: The Human Communicator i
 an Era of AI. The most recent work is listed first.</p>
 
 {% assign sorted_portfolio = site.portfolio | sort: 'date' | reverse %}
-{% for post in sorted_portfolio %}
+{% assign main_portfolio = sorted_portfolio | where_exp: "post", "post.portfolio_order != 'bottom'" %}
+{% assign bottom_portfolio = sorted_portfolio | where_exp: "post", "post.portfolio_order == 'bottom'" %}
+{% for post in main_portfolio %}
+  {% include archive-single.html %}
+{% endfor %}
+{% for post in bottom_portfolio %}
   {% include archive-single.html %}
 {% endfor %}
