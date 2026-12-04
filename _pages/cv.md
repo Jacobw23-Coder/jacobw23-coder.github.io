@@ -53,7 +53,7 @@ redirect_from:
 
 *Summer 2025*
 
-- Assisted account management teams in servicing employee benefits, clients, and responding to client service requests.
+- Assisted account management teams in servicing employee benefits clients and responding to client service requests.
 - Communicated with account managers and producers to support day-to-day client service operations.
 - Worked in a team to develop and implement AI-driven workflow improvements to increase workplace efficiency.
 - Studied for and attained a Virginia Life, Health & Annuities license from the Virginia Bureau of Insurance.
