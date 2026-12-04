@@ -9,7 +9,6 @@ redirect_from:
 
 <!-- ============================================================ -->
 <!-- THIS IS A WORKED EXAMPLE. DELETE ALL OF THIS AND REPLACE IT  -->
-<!-- WITH YOUR OWN CONTENT. DO NOT SUBMIT ROBIN HOKIE'S WORDS.    -->
 <!-- ============================================================ -->
 
 Hello, I am a senior at Virginia Tech graduating in May 2027 with a Bachelor of Arts in Communication and a minor in Professional Sales. During my time at VT, I have developed a deep appreciation for communication as not only an academic discipline, but also as a major guiding force in life.

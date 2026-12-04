@@ -9,7 +9,6 @@ redirect_from:
 
 <!-- ============================================================ -->
 <!-- THIS IS A WORKED EXAMPLE. DELETE ALL OF THIS AND REPLACE IT  -->
-<!-- WITH YOUR OWN CV. DO NOT SUBMIT ROBIN HOKIE'S CREDENTIALS.   -->
 <!-- ============================================================ -->
 
 {% include base_path %}
