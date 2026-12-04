@@ -17,9 +17,9 @@ I have come to realize that the daily, sometimes involuntary act of communicatin
 
 My journey toward becoming the person I am today did not begin in a classroom or lecture hall. Much of my development came through experiences that required discipline, patience, and an understanding of people long before I knew how to put those qualities to work.
 
-Coming from humble beginnings in Southern Virginia, I learned early on that personal growth is rarely achieved when it is not earned. My experiences there taught me how to navigate challenges, adapt to shifting circumstances, and find ways to move upward.
-
 **My Background**
+
+Coming from humble beginnings in Southern Virginia, I learned early on that personal growth is rarely achieved when it is not earned. My experiences there taught me how to navigate challenges, adapt to shifting circumstances, and find ways to move upward.
 
 My family has also played an immeasurable role in shaping my character. I often found myself acting as a family conflict mediator and source of stability between family members, earning the distinction of being the glue that strengthens our bonds. Those experiences sharpened my ability to actively listen, understand conflicting perspectives, and recognize the importance of communication.
 
