@@ -17,6 +17,12 @@ date: 2024-11-20
 **Audience:** Course instructor, Student Peers
 
 ---
+**Sales Presentation Goals:**
+1. **RUnderstand Your Product Offering -** The First step of any good salesperson is to have an understanding of the product that they are trying to sell.
+2. **Identify Potential Buyers -** After understanding the product offerings, prospecting and outreach is done to identify customers who's need could be fulfilled by your product.
+3. **Gain an Understanding of the Customer's Needs -** Through effective questioning, listening and diagnosing the needs of the customer during a sales meeting, the salesperson should have a good understanding of how their product offering could benefit the customer.
+4. **Tailor the Product Offering to Customer Needs -** Following the sales meeting, the salesperson must tailor the offering to the problems diagnosed during the Q&A process.
+5. **Sell and Close The Deal -** Finally, the salesperson must offer their company's tailored product to the customer, explaining its benefits. During this process, identifying when the customer is ready to buy is a crucial step that is often missed.
 
 ## Sales Pitch Visual Aid 
 
