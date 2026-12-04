@@ -9,15 +9,9 @@ human communicators bring to an AI-shaped world.
 
 ## Before you do anything else: read this
 
-This template comes pre-filled with a fictional student named **Robin Hokie**. Robin's
-content is there to show you what a finished portfolio looks like — the structure, the
-voice, the level of detail. Note that Robin's portfolio isn't just CMST 4714 work: it
-spans all four years of the Communication major, from a freshman public speaking class
-through this semester's capstone course. **Your own portfolio should do the same** —
-include work from other courses, not only CMST 4714 — and you **must replace all of
-Robin's content with your own.**
-
-Do not edit around Robin's text. Delete it and start fresh. 
+This repository contains the portfolio of Jacob White, a senior Communication major at
+Virginia Tech. Its content presents coursework, professional experience, certifications,
+and other work samples in a polished personal-portfolio format.
 
 ---
 
@@ -79,8 +73,7 @@ wrong and how do I fix it?"* Most errors are a single character off in a YAML fi
 
 ### 5. Visit your site
 
-Go to `https://yourusername.github.io`. You should see Robin Hokie's portfolio. Now
-start replacing it.
+Go to `https://jacobw23-coder.github.io` to view the published portfolio.
 
 ---
 
@@ -107,8 +100,7 @@ of creating a new one. Every new codespace uses up more of your free allowance.
   look only appears after you commit and the site rebuilds.
 - **Uploading files** (photos, PDFs) — drag them from your computer onto a folder in
   the Explorer, e.g. `images/` or `files/`.
-- **Search** — `Ctrl+Shift+F` (Mac: `Cmd+Shift+F`) searches every file. Search for
-  "Robin" to find content you still need to replace.
+- **Search** — `Ctrl+Shift+F` (Mac: `Cmd+Shift+F`) searches every file.
 
 ### Saving your work (committing)
 
@@ -118,8 +110,7 @@ and not on your live site — until you commit and push.**
 1. Click the **Source Control** icon in the left bar (the branching-lines icon; a
    number shows how many files you changed).
 2. Review your changes — click any file to see before/after.
-3. Type a clear message in the box at the top, e.g. *"Replace Robin's About page with
-   my bio."*
+3. Type a clear commit message describing the change, such as *"Update About page."*
 4. Click **Commit**, then **Sync Changes** (or use the arrow next to **Commit** and
    choose **Commit & Push**).
 5. Wait 2–5 minutes, check the **Actions** tab, then refresh your site.
@@ -217,9 +208,7 @@ edits to your files for you.
 
 ### About the `_portfolio/` files
 
-Robin's example portfolio has eight files in `_portfolio/`, one per work sample,
-spanning freshman year through this semester's CMST 4714 projects. Each file's front
-matter includes:
+Portfolio work samples are stored in `_portfolio/`. Each file's front matter includes:
 
 ```yaml
 course: "CMST 1016: Introduction to Public Speaking"
@@ -227,21 +216,18 @@ term: "Fall 2023"
 date: 2023-10-12
 ```
 
-The Portfolio page lists every entry in one list, **newest first**, based on `date`. You
-do not need to keep exactly eight files or exactly Robin's courses — add, remove, or
-rename files to match your own coursework, but keep at least one sample from CMST 4714
-and, if you have them, samples from earlier courses so your portfolio reflects your
-whole time at Virginia Tech, not just this semester.
+The Portfolio page lists every entry in a single collection. Entries can be added,
+removed, or renamed to match your coursework and professional experience.
 
 ### Adding images to a portfolio entry
 
-Four of Robin's entries include a stock photo, each showing a different way to add an
-image. Open these files to see the code (each one has a comment explaining it):
+Some portfolio entries include images or embedded PDFs. Review the existing files for
+examples of how to add media:
 
 | File | Shows how to |
 |------|--------------|
-| `_portfolio/pr-campaign-plan.md` | Add an image with a caption |
-| `_portfolio/intentio-algorithmi-presentation.md` | Make an image smaller and centered |
+| `_portfolio/ai-memo-3-broken-artifact.md` | Link to an external project |
+| `_portfolio/insurance-credentials.md` | Embed a PDF or certificate |
 
 The basic format is:
 
